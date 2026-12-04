@@ -79,6 +79,7 @@ pub_common = {
     "tip": 760, # 760 = "izvorni znanstveni rad"
     "status": 965, # 965 = "objavljeno"
     "suradnja_medjunarodna": "D",
+    "koautorstvo": "N",
     "recenzija": {
         "status": 900, # 900 = "da"
         "vrsta": 903 # 903 = "međunarodna recenzija"
