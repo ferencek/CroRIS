@@ -40,7 +40,7 @@ cfg_sets = {
 authors = {
 #    Author_name      : [Author_full_name,                CroRIS_ID,     Institution_ID]
     'Antunovic, Z'    : ['Antunović, Željko',                 18440,                114], # retired
-    'Asenov, P'       : ['Asenov, Patrick',                   55305,                 66], # retired
+    'Asenov, P'       : ['Asenov, Patrick',                   55305,                 66],
     'Bargassa, P'     : ['Bargassa, Pedrame',                 46796,                 66],
     'Brigljevic, V'   : ['Brigljević, Vuko',                  17389,                 66],
     'Ceci, S'         : ['Ceci, Saša',                         3333,                 66],
