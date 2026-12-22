@@ -469,7 +469,10 @@ def prepare_input(list_of_papers, output_file, configuration, exclusion_list):
 
     print('------------------------------------------------')
 
-    print('\n%i paper(s) prepared for upload' % len(data))
+    print('\n{} paper(s) '.format(len(data)) + ('with the following DOIs' if len(data) > 0 else '') + ' prepared for upload' + (':\n' if len(data) > 0 else ''))
+    if len(data) > 0:
+        for paper in data:
+            print('  {}'.format(paper['doi']))
     if skip_counter > 0:
         print('\n%i paper(s) skipped:' % skip_counter)
         if len(excluded) > 0:
