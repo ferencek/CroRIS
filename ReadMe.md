@@ -114,7 +114,7 @@ To link project(s) to a specific publication, an additional `projects` field con
 
 ### Known problems
 
-Some publications are missing the 'number_of_pages' field in their metadata. A workaround for such cases is to add by hand the 'totpages' field in the input BibTeX file and set its value to the actual number of pages of the published document.
+Some publications are missing the `number_of_pages` field in their metadata. A workaround for such cases is to add by hand the `totpages` field in the input BibTeX file and set its value to the actual number of pages of the published document.
 
 ## Contact information
 
